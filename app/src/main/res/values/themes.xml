@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.GravadorTela" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/vermelho</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:colorBackground">@color/fundo</item>
+        <item name="android:statusBarColor">@color/fundo</item>
+        <item name="android:navigationBarColor">@color/fundo</item>
+    </style>
+</resources>
